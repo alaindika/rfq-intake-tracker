@@ -1,0 +1,8 @@
+Check,Scenario,Expected,Observed,Result
+T01,"Email without a PDF, initial version","One row, count 0, Needs review - no attachments",Observed expected row in Excel connector output,PASS
+T02,Replay of T01,Duplicate gate stops before files or new row,Skip already logged email succeeded; downstream actions skipped,PASS
+T03,Test 002: one PDF,"One unique file, one row, count 1, Ready for review","Observed saved file, matching private URL and expected register fields",PASS
+T04,"Test 003: two PDFs, one filename reused from T03","Two additional unique files, one row, count 2",Observed two generated files and one count-2 row; T03 file retained,PASS
+T05,"Test 004: no files, complete version",Empty attachment loop completes; review row is written,Observed count 0 and Needs review - no attachments in successful run,PASS
+T06,Replay of Test 003,No further files or register entry,Successful duplicate termination; attachment loop and Excel write skipped,PASS
+T07,Download and compare all generated PDFs,All three stored files equal their original inputs,Byte-for-byte comparisons passed; SHA-256 values retained in file_integrity.json,PASS

@@ -1,0 +1,23 @@
+[
+  {
+    "saved_file": "a7c2ab26-f368-4cf9-8c5e-12397676b554_RFQ-2026-101.pdf",
+    "source_file": "RFQ-2026-101.pdf",
+    "bytes": 2241,
+    "sha256": "4ac1b6c71f5c2b32ecd905c829cc0aaad539141e16f46ca46a6c5e62baae3c68",
+    "matches_original": true
+  },
+  {
+    "saved_file": "8e074222-3011-48ac-9fd9-f7c23d3865ed_RFQ-2026-101.pdf",
+    "source_file": "RFQ-2026-101.pdf",
+    "bytes": 2241,
+    "sha256": "4ac1b6c71f5c2b32ecd905c829cc0aaad539141e16f46ca46a6c5e62baae3c68",
+    "matches_original": true
+  },
+  {
+    "saved_file": "dfdc0c91-b24c-4b06-96b8-5a47a7fed7a7_RFQ-2026-102.pdf",
+    "source_file": "RFQ-2026-102.pdf",
+    "bytes": 2206,
+    "sha256": "17eef2cf13c8f41e723e3dad4e4287413f1f9f142e66e37146f8477b35d89bb0",
+    "matches_original": true
+  }
+]
