@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "scope": "F1 file only; other v2 output hashes not completed",
+  "source_file": "../RFQ-2026-101.pdf",
+  "saved_file": "f1_downloaded_output.pdf",
+  "bytes": 2241,
+  "sha256": "4ac1b6c71f5c2b32ecd905c829cc0aaad539141e16f46ca46a6c5e62baae3c68"
+}

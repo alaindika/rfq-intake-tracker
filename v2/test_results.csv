@@ -1,0 +1,14 @@
+date,test_id,status,scenario,observed_result,method
+2026-12-07,F1,PASS,One PDF email,One SharePoint item and one OneDrive file; initial status Ready for review.,Manual live UI observation
+2026-12-07,F2,PASS,Two PDFs in one email,"One item, attachment count 2 and two file URLs.",Manual live UI observation
+2026-12-07,F3,PASS,Original filename reused,Different generated names across emails; original file link opened. Full second-run byte comparison not completed.,Manual live UI observation
+2026-12-07,F4,PASS,No attachments,"One item with count 0, empty file fields and Needs review - no attachments.",Manual live UI observation
+2026-12-07,F5,PASS,Resubmit successful F1 run,Duplicate branch terminated; attachment and Create item actions skipped; list remained at three items.,Manual live UI observation
+2026-12-07,F6,PASS,Attempt duplicate MessageId in list,Save rejected with This value already exists in the list; no fourth item created.,Manual live UI observation
+2026-12-07,F7,PARTIAL,Downloaded PDF integrity,F1 download SHA-256 matched source. Two-PDF run files not downloaded for hashing because browser navigation timed out.,Manual live UI observation
+2026-12-07,A1,PASS,Newest-first queue,"Two-PDF request, no-attachment request, one-PDF request appeared in received-time order.",Manual live UI observation
+2026-12-07,A2,PASS,Filter and subject-prefix search,In review returned F1 only; unmatched search returned empty; F1 prefix returned F1.,Manual live UI observation
+2026-12-07,A3,PASS,Open document,F1 source link opened the expected fictional RFQ-2026-101 PDF.,Manual live UI observation
+2026-12-07,A4,PASS,Edit status owner notes,"Saved In review, Alain Dika and a review note in Studio preview; reloaded SharePoint showed matching values.",Manual live UI observation
+2026-12-07,A5,PASS,Read-only intake fields,Eight intake cards audited as DisplayMode.View; sender and count read-only while review form was editable.,Manual live UI observation
+2026-12-07,A6,PASS,Published player write-through,"After authorised connection consent, player loaded all three items; changed note saved and confirmed after reloading SharePoint.",Manual live UI observation
